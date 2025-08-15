@@ -1,5 +1,3 @@
-math.randomseed(os.time())
-
 local Graph = {}
 
 Graph.ENABLE_LOG = true
